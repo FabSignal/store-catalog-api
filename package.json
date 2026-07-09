@@ -1,0 +1,41 @@
+{
+  "name": "store-catalog-api",
+  "version": "1.0.0",
+  "description": "REST API for managing a store product catalog with Express, Firestore, and JWT.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FabSignal/store-catalog-api.git"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "firebase",
+    "firestore",
+    "jwt",
+    "api",
+    "catalog"
+  ],
+  "author": "FabSignal",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/FabSignal/store-catalog-api/issues"
+  },
+  "homepage": "https://github.com/FabSignal/store-catalog-api#readme",
+  "dependencies": {
+    "body-parser": "^2.3.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "firebase": "^12.15.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
